@@ -1,0 +1,11 @@
+build/
+exe/
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+.vs/
+.vscode/
+_smoke_*.txt
